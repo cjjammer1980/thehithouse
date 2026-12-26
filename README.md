@@ -2,8 +2,8 @@
 
 Statisk udgave af The Hit House' hjemmeside. Ren HTML og CSS, intet build-trin og ingen afhængigheder.
 
-- `index.html` – hele siden (tekst, CSS og lidt JavaScript til videoen)
-- `assets/` – billeder (AVIF med WebP som reserve), skrifttyper og ikoner
+- `index.html` – hele siden (tekst, CSS og JavaScript til bandet og bookingen)
+- `assets/` – billeder, skrifttyper og ikoner
 - `404.html`, `robots.txt`, `sitemap.xml`
 
 Ret teksten direkte i `index.html`. Se siden lokalt med `python3 -m http.server`.
@@ -22,4 +22,4 @@ Ret teksten direkte i `index.html`. Se siden lokalt med `python3 -m http.server`
 
 Behold WordPress-siden, til den nye side kører på domænet.
 
-Skrifttyperne Work Sans og Saira er udgivet under SIL Open Font License.
+Skrifttyperne Work Sans og Saira er udgivet under SIL Open Font License, Permanent Marker under Apache License 2.0.

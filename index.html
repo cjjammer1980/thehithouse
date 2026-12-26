@@ -4,202 +4,270 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Hit House | Live musik til fest, bryllup &amp; events</title>
+<meta name="claude:search" content="Hjemmeside for rocktrioen The Hit House. En gul koncertplakat, hvor man tænder guitar, bas og trommer og hører dem spille sammen i browseren. Sætliste, prisberegner og booking.">
 <meta name="description" content="The Hit House er en erfaren rocktrio, der spiller klassikere fra 60'erne, 70'erne og 80'erne. Live musik til fest, bryllup, firmafest, byfest eller privat fest.">
 <link rel="canonical" href="https://thehithouse.dk/">
-<meta name="theme-color" content="#191a1f">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="da_DK">
-<meta property="og:site_name" content="The Hit House">
+<meta name="theme-color" content="#fad748">
 <meta property="og:title" content="The Hit House | Live musik til fest, bryllup &amp; events">
-<meta property="og:description" content="Erfaren rocktrio, der spiller klassikere fra 60'erne, 70'erne og 80'erne til bryllup, firmafest, byfest og privat fest.">
-<meta property="og:url" content="https://thehithouse.dk/">
 <meta property="og:image" content="https://thehithouse.dk/assets/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/work-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Saira;src:url(assets/saira.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Saira;src:url(assets/saira.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Tusch;src:url(assets/tusch.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Work Sans";src:url(assets/work-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--bg:#191a1f;--panel:#1e2329;--gul:#fad748;--tekst:#eeeff2;--gap:32px;--r:24px}
-*{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--tekst);font:400 18px/1.6 "Work Sans",system-ui,sans-serif;letter-spacing:.01em}
-img{display:block;width:100%;height:100%;object-fit:cover}
+:root{color-scheme:light;--gul:#fad748;--sort:#17161a;--lys:#fff6d2;--blaa:#2734e0;--roed:#e2382c;--cyan:#0f8fb3}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--gul);color:var(--sort);font:400 18px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.stor{font:800 1em/.86 Saira,"Arial Narrow",Impact,sans-serif;letter-spacing:-.015em}
+h2{font-size:clamp(52px,8vw,116px);text-wrap:balance}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--gul);outline-offset:4px}
-h1,h2,h3{font-family:Saira,"Arial Narrow",sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
-h1{font-size:clamp(48px,5vw,64px)}
-h2{font-size:clamp(36px,3.6vw,46px)}
-h3{font-size:23px}
-.w{width:min(1280px,100% - 32px);margin-inline:auto}
-.sek{padding-block:clamp(56px,7vw,96px)}
-.panel{background:var(--panel)}
-.kort{border-radius:var(--r);overflow:hidden}
-.midt{max-width:672px;margin-inline:auto;text-align:center}
-.midt p{margin-top:16px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:16px;top:16px;background:var(--gul);color:#191a1f;padding:8px 16px;z-index:2}
-.top{display:flex;align-items:center;gap:18px;padding-block:32px;font-size:20px;font-weight:600;line-height:1.3;text-transform:uppercase;text-decoration:none;letter-spacing:-.01em}
-.top svg{width:42px;height:42px;fill:var(--gul);flex:none}
-.knap{display:inline-block;background:var(--gul);color:#191a1f;font-size:16px;font-weight:500;line-height:1.5;padding:10px 18px;border-radius:99px;text-align:center;text-decoration:none;transition:background-color .15s}
-.knap:hover{background:#ffe67d}
-.hero{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 148px;gap:var(--gap);min-height:701px;padding-bottom:0;margin-bottom:clamp(56px,7vw,96px)}
-.hero>.foto{grid-row:1/3;position:relative}
-.foto img{position:absolute;inset:0}
-.intro{background:var(--panel);padding:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:32px}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.tal{background:var(--panel);padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.tal b{font:600 44px/1.1 Saira,"Arial Narrow",sans-serif;letter-spacing:-.02em;color:var(--gul)}
-.tal span{font:600 23px/1.15 Saira,"Arial Narrow",sans-serif;letter-spacing:-.02em}
-.duo .foto{position:relative}
-.video{position:relative;display:block;max-width:672px;aspect-ratio:16/9;margin:64px auto;background:#000}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video span{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;background:var(--gul);display:grid;place-items:center;transition:background-color .15s}
-.video:hover span{background:#ffe67d}
-.video svg{width:30px;height:30px;margin-left:5px;fill:#191a1f}
-.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-bottom:64px}
-.tre article{background:var(--bg);border-radius:var(--r);padding:48px 28px;text-align:center;font-size:16px}
-.tre svg{width:48px;height:48px;margin-bottom:24px}
-.tre p{margin-top:36px}
-.ikon{fill:none;stroke:var(--gul);stroke-width:1.5}
-.saet{display:grid;grid-template-columns:2fr 1fr;gap:var(--gap);align-items:start}
-.band{position:relative;min-height:347px;display:flex;flex-direction:column;justify-content:flex-end;padding:32px;color:#fff}
-.band:after{content:"";position:absolute;inset:0;background:linear-gradient(#32272b66,#32272bcc 75%)}
-.band>:not(picture){position:relative;z-index:1}
-.band img{position:absolute;inset:0;object-position:50% 40%}
-.band h2,.liste h2{font-family:inherit;letter-spacing:.01em}
-.band h2{font-size:clamp(24px,2.5vw,32px)}
-.band p{font-size:16px}
-.liste{background:var(--gul);color:#191a1f;padding:48px 32px}
-.liste h2{font-size:24px;line-height:1.4;margin-bottom:32px}
-.liste ul{list-style:none;padding:0}
-.kontakt a{white-space:nowrap}
-.pris{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);background:var(--bg);padding:48px;margin-top:64px}
-.pris ul{list-style:none;padding:0;display:grid;gap:32px;align-content:start}
-.pris li{display:grid;grid-template-columns:40px 1fr;gap:20px;font-size:16px}
-.pris li svg{width:40px;height:40px}
-.pris li h3{margin-bottom:6px}
-.boks{background:var(--panel);padding:64px clamp(24px,5vw,64px);text-align:center}
-.boks h2{font-size:clamp(42px,4.2vw,54px);line-height:1.05;margin-bottom:20px}
-.boks p{margin-top:12px}
-.boks p+p{margin-top:28px}
-.boks .knap{display:block;margin-top:48px}
-footer{padding-block:64px;text-align:center}
-footer a{text-decoration:none}
-footer a:hover{text-decoration:underline}
-footer svg{width:24px;height:24px;fill:currentColor}
-footer .fb{display:inline-grid;place-items:center;width:48px;height:48px;margin-bottom:8px}
-@media(max-width:820px){
-:root{--gap:20px}
-.hero{display:flex;flex-direction:column;min-height:0}
-.hero>.foto{aspect-ratio:1}
-.intro{padding:40px 28px}
-.tal{min-height:132px}
-.duo .foto{min-height:132px}
-.tre,.saet,.pris{grid-template-columns:1fr}
-.tre article{padding:40px 24px}
-.tre p{margin-top:20px}
-.pris{padding:32px 20px 20px}
-.video{margin-block:40px}
-}
-@media(max-width:400px){.top{font-size:17px}.tal b{font-size:36px}.tal,.duo{gap:12px}.tal{padding:18px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.knap{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;background:var(--sort);color:var(--gul);font:600 18px/1.3 "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.knap:hover{background:var(--blaa);color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"The Hit House","url":"https://thehithouse.dk/","image":"https://thehithouse.dk/assets/og.jpg","description":"Rocktrio, der spiller live musik til bryllup, firmafest, byfest og privat fest i hele Danmark.","genre":"Rock","email":"info@thehithouse.dk","telephone":"+4520633946","sameAs":["https://www.facebook.com/thehithouse"]}</script>
 </head>
 <body>
 <a class="skip" href="#indhold">Spring til indhold</a>
-<header class="w"><a class="top" href="./"><svg viewBox="0 0 1000 1000" aria-hidden="true"><path fill-rule="evenodd" d="M 512 24 C 511 26, 510 28, 510 28 C 509 28, 509 31, 509 35 C 509 44, 504 48, 500 43 C 499 41, 498 41, 492 41 C 481 41, 479 44, 480 59 C 480 63, 486 67, 491 67 C 494 68, 496 69, 496 74 C 497 80, 496 81, 482 80 L 470 80 467 83 C 459 91, 465 104, 476 104 C 484 103, 485 104, 484 113 C 484 120, 479 124, 475 122 C 474 121, 471 121, 468 121 C 459 121, 456 123, 456 134 C 456 145, 458 148, 469 148 C 477 147, 477 148, 474 155 L 471 160 460 160 C 450 160, 450 160, 447 163 C 443 167, 441 172, 443 175 C 444 176, 445 179, 445 180 C 445 183, 445 184, 449 184 C 457 184, 461 188, 460 198 C 460 206, 460 207, 462 208 C 464 209, 465 211, 465 212 C 465 214, 466 216, 471 221 C 474 224, 477 227, 477 228 C 477 229, 477 231, 478 232 C 480 234, 481 241, 481 257 C 481 260, 481 289, 481 321 C 481 352, 480 382, 480 388 C 477 412, 476 436, 476 501 C 476 551, 476 571, 475 574 C 474 575, 473 580, 473 584 C 472 591, 468 597, 464 597 C 463 597, 461 597, 460 599 C 457 602, 437 602, 434 599 C 432 597, 430 597, 429 597 C 427 597, 425 595, 423 594 C 422 593, 420 592, 419 592 C 417 592, 413 586, 412 584 C 412 582, 410 580, 409 580 C 408 579, 408 578, 408 577 C 408 576, 407 574, 406 573 C 404 571, 404 569, 404 566 C 404 564, 403 560, 402 558 C 400 554, 399 552, 400 543 C 400 535, 400 533, 398 532 C 397 531, 397 530, 396 528 C 396 526, 395 525, 394 524 C 393 523, 392 522, 391 522 C 389 519, 378 519, 376 522 C 375 523, 372 526, 369 528 C 367 531, 365 533, 365 534 C 365 534, 364 535, 363 536 C 362 537, 360 540, 360 542 C 360 544, 359 547, 358 548 C 355 551, 356 601, 359 606 C 360 610, 361 612, 360 614 C 360 617, 360 619, 362 621 C 363 622, 364 625, 364 627 C 364 629, 365 633, 366 634 C 367 636, 368 639, 368 640 C 368 641, 368 643, 370 645 C 371 647, 373 650, 373 652 C 373 654, 373 655, 374 656 C 376 657, 376 658, 376 661 C 376 663, 377 665, 378 667 C 380 669, 381 671, 381 674 C 381 676, 381 679, 383 680 C 384 683, 385 684, 384 688 C 384 691, 384 695, 385 697 C 386 703, 386 713, 385 718 C 384 721, 384 725, 384 728 C 385 733, 384 734, 383 737 C 381 738, 381 741, 381 743 C 381 745, 380 747, 378 749 C 377 750, 376 753, 376 755 C 375 757, 374 759, 373 760 C 372 761, 372 762, 372 764 C 372 766, 372 767, 370 768 C 369 769, 368 771, 368 772 C 368 773, 367 775, 366 776 C 364 777, 364 778, 364 779 C 364 780, 363 782, 362 783 C 361 783, 361 784, 361 785 C 361 786, 360 787, 359 788 C 357 789, 357 791, 357 792 C 357 793, 356 794, 355 796 C 353 797, 353 799, 353 800 C 353 801, 352 803, 351 804 C 350 805, 348 807, 348 809 C 348 811, 347 814, 346 815 C 344 817, 344 819, 344 820 C 345 822, 344 823, 343 825 C 341 826, 341 829, 340 833 C 340 836, 339 839, 338 841 C 335 844, 335 892, 338 898 C 339 901, 341 904, 341 906 C 341 907, 341 910, 343 911 C 344 913, 344 915, 344 916 C 344 918, 344 919, 346 920 C 347 921, 349 922, 349 924 C 349 925, 350 928, 352 930 C 353 932, 356 936, 358 938 C 362 944, 368 950, 372 952 C 374 953, 376 954, 376 954 C 376 955, 376 956, 377 956 C 378 956, 379 957, 380 958 C 381 959, 382 961, 383 961 C 384 961, 387 962, 390 964 C 392 966, 395 968, 396 968 C 397 968, 399 968, 401 969 C 402 971, 405 972, 407 972 C 409 972, 411 973, 412 974 C 414 976, 415 976, 416 976 C 418 976, 420 976, 422 977 C 425 978, 429 980, 433 980 C 437 980, 439 981, 441 982 C 442 984, 444 984, 450 984 C 455 984, 459 984, 464 986 C 474 989, 534 989, 543 986 C 548 984, 551 984, 557 984 C 563 984, 565 984, 566 982 C 568 980, 570 980, 575 980 C 579 980, 581 979, 582 978 C 584 977, 586 976, 589 976 C 591 976, 594 975, 595 974 C 597 972, 599 972, 600 972 C 601 972, 603 972, 604 971 C 605 969, 607 969, 608 969 C 608 969, 610 968, 612 967 C 613 965, 615 965, 616 965 C 618 965, 619 963, 620 962 C 621 961, 623 960, 623 960 C 624 960, 626 959, 627 958 C 627 957, 628 957, 629 957 C 630 957, 651 935, 653 932 C 654 930, 655 928, 655 927 C 656 925, 657 924, 658 924 C 659 924, 660 922, 660 921 C 660 919, 660 917, 661 916 C 662 915, 664 913, 664 910 C 664 908, 665 905, 666 904 C 668 903, 668 901, 668 896 C 668 892, 669 889, 670 886 C 672 881, 672 864, 670 859 C 669 857, 668 853, 668 848 C 668 841, 667 839, 666 837 C 664 835, 664 833, 664 831 C 664 829, 663 826, 662 825 C 660 823, 660 821, 660 820 C 660 818, 660 817, 659 816 C 658 815, 656 813, 656 811 C 656 809, 655 807, 654 807 C 653 807, 653 805, 653 804 C 653 803, 652 801, 651 800 C 649 799, 649 797, 649 796 C 649 794, 647 793, 646 792 C 644 791, 644 789, 644 787 C 644 786, 643 784, 642 784 C 641 784, 640 781, 638 778 C 636 775, 634 772, 634 771 C 633 771, 633 769, 633 768 C 633 767, 631 764, 630 762 C 628 760, 628 758, 628 756 C 628 755, 628 753, 626 751 C 623 746, 622 724, 626 719 C 628 717, 628 715, 628 711 C 628 706, 628 705, 630 703 C 631 702, 632 699, 632 696 C 632 693, 633 691, 634 689 C 635 688, 636 686, 636 683 C 636 680, 637 678, 638 677 C 639 676, 640 674, 640 672 C 640 669, 641 667, 642 665 C 643 664, 644 662, 644 659 C 644 656, 645 654, 646 652 C 648 651, 648 649, 648 641 C 648 636, 649 631, 649 630 C 651 627, 651 619, 649 613 C 648 609, 647 606, 648 602 C 648 598, 648 597, 647 596 C 645 596, 645 594, 645 593 C 645 591, 643 589, 642 587 C 641 586, 640 584, 640 583 C 640 580, 630 576, 622 576 L 614 576 608 581 C 605 585, 603 587, 604 588 C 604 589, 604 592, 602 594 C 601 598, 600 601, 600 608 C 600 614, 600 617, 598 618 C 597 619, 596 622, 596 624 C 596 627, 595 629, 594 630 C 593 631, 593 632, 593 633 C 593 634, 583 643, 580 645 C 575 649, 547 649, 543 646 C 542 645, 540 645, 539 644 C 538 644, 537 643, 536 642 C 536 641, 535 640, 534 639 C 534 638, 533 636, 532 635 C 532 633, 531 605, 532 536 C 532 440, 532 406, 528 329 C 527 289, 528 213, 530 211 C 531 210, 532 207, 532 205 C 532 203, 532 201, 534 200 C 535 200, 536 198, 536 197 C 536 195, 538 192, 544 186 C 550 180, 553 177, 552 176 C 552 175, 552 173, 553 172 C 554 170, 554 169, 553 166 C 552 164, 552 160, 552 156 C 552 150, 551 148, 550 145 C 548 142, 547 141, 548 136 C 549 131, 548 130, 546 125 C 544 120, 543 118, 544 114 C 544 111, 544 109, 542 107 C 534 97, 540 72, 552 68 C 555 67, 561 62, 561 61 C 561 61, 561 60, 562 59 C 566 56, 565 50, 560 45 C 557 43, 550 36, 545 31 L 534 21 524 21 L 514 21 512 24 M 471 683 C 466 688, 466 693, 471 697 L 474 700 504 700 L 533 701 537 697 C 540 694, 540 693, 540 689 C 539 680, 540 680, 505 680 L 474 680 471 683 M 478 741 C 476 742, 474 743, 472 744 C 466 746, 466 758, 472 760 C 473 760, 475 762, 476 763 C 479 765, 527 765, 532 764 C 544 758, 545 748, 534 742 C 528 739, 483 738, 478 741 M 477 799 C 468 802, 465 811, 471 817 L 474 820 502 820 L 530 821 533 818 C 534 817, 536 814, 537 813 L 540 809 537 805 C 535 801, 534 800, 532 800 C 526 799, 480 799, 477 799 M 567 811 C 560 818, 564 827, 574 828 C 582 829, 586 822, 584 813 L 583 809 579 808 C 576 808, 573 808, 572 808 C 571 808, 569 809, 567 811 M 616 837 C 608 840, 608 841, 608 848 C 608 857, 612 861, 620 860 C 623 860, 625 859, 627 857 C 627 856, 629 854, 630 853 C 634 849, 633 847, 627 841 C 621 835, 620 835, 616 837 M 482 859 C 469 860, 463 869, 471 877 L 474 880 504 880 L 534 880 537 877 C 540 874, 540 874, 540 868 L 539 861 534 860 C 528 858, 494 858, 482 859"/></svg>Live musik til fest – The Hit House</a></header>
-
 <main id="indhold">
-<section class="hero w">
-<picture class="foto kort"><source type="image/avif" srcset="assets/hero-480.avif 480w,assets/hero-700.avif 700w" sizes="(max-width:820px) 100vw,624px"><img src="assets/hero-700.webp" srcset="assets/hero-480.webp 480w,assets/hero-700.webp 700w" sizes="(max-width:820px) 100vw,624px" width="700" height="666" alt="Guitarist synger i mikrofon i blåt scenelys" fetchpriority="high"></picture>
-<div class="intro kort">
-<h1>The Hit House</h1>
-<p>The Hit House er en sammenspillet rocktrio med guitar, bas og trommer – vi spiller de største hits fra 60’erne, 70’erne og 80’erne, så dine gæster ikke kan sidde stille. Perfekt til bryllupper, firmafester, byfester og private arrangementer.</p>
-<a class="knap" href="mailto:info@thehithouse.dk">Book os til din næste fest</a>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(100svh,940px)}
+.titel{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:28px 40px 40px max(20px,calc((100vw - 1240px)/2))}
+.titel nav{display:flex;gap:24px;font-weight:600;font-size:17px}
+.titel nav a{text-underline-offset:5px;padding-block:8px}
+.titel h1{font-size:clamp(110px,14.4vw,222px);line-height:.76;margin-left:-.03em}
+.titel h1 span{display:block}
+.titel p{max-width:31em;margin-bottom:24px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(480px,1fr) auto;position:relative}
+.trio button{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:0;padding:24px 20px 28px;background:var(--sort);color:var(--gul);font:inherit;text-align:left;cursor:pointer;transition:background-color .12s}
+.trio button+button{border-left:1px solid #38363d}
+.trio button::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff90,#ffffff00 85%);clip-path:polygon(44% 0,56% 0,108% 100%,-8% 100%);opacity:0;transition:opacity .12s}
+.trio button[aria-pressed=true]{background:var(--f);color:#fff}
+.trio button[aria-pressed=true]::before{opacity:.55}
+.trio button:hover:not([aria-pressed=true]){background:#26242b}
+.trio button:focus-visible{outline-offset:-8px;outline-color:#fff}
+.trio svg{position:absolute;inset:4% 8% 128px;width:84%;height:calc(96% - 128px);fill:currentColor;overflow:visible}
+.trio .hul{fill:var(--sort)}.trio [aria-pressed=true] .hul{fill:var(--f)}
+.trio .streng{stroke:var(--sort);stroke-width:3;fill:none}.trio [aria-pressed=true] .streng{stroke:var(--f)}
+.trio .stel{stroke:currentColor;stroke-width:7;fill:none;stroke-linecap:round}
+.trio g{transform-box:fill-box;transform-origin:center}
+.trio .stor{position:relative;font-size:clamp(34px,4.4vw,66px)}
+.trio small{position:relative;font-size:15px;line-height:1.35;margin-top:8px;min-height:2.7em}
+.status{grid-column:1/-1;background:var(--sort);color:var(--lys);padding:14px 20px;font-size:16px;border-top:1px solid #38363d;min-height:56px}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column;min-height:0}
+.titel{display:contents}
+.titel nav{order:0;padding:14px 20px 0;justify-content:space-between}
+.titel h1{order:1;padding:10px 20px 16px;white-space:nowrap;font-size:22vw;line-height:.8}
+.titel h1 span{display:inline}
+.titel nav a{white-space:nowrap}
+.trio{order:2;grid-template-rows:min(56svh,460px) auto}
+.trio button{padding:16px 12px}.trio svg{inset:4% 6% 104px;width:88%;height:calc(96% - 104px)}
+.trio small{font-size:14px}
+.titel>div{order:3;padding:32px 20px 48px}
+}
+@media(max-width:360px){.titel nav{font-size:15px;gap:12px}.trio .stor{font-size:30px}}
+</style>
+<section class="hero">
+<div class="titel">
+<nav aria-label="Menu"><a href="#saetliste">Sætliste</a><a href="#fester">Fester</a><a href="#booking">Pris og booking</a></nav>
+<h1><span>The </span><span>Hit </span><span>House</span></h1>
+<div>
+<p>En sammenspillet rocktrio med guitar, bas og trommer. Vi spiller de største hits fra 60’erne, 70’erne og 80’erne, så dine gæster ikke kan sidde stille.</p>
+<a class="knap" href="#booking">Book os til din næste fest</a>
 </div>
-<div class="duo">
-<p class="tal kort"><b>+ 300 shows</b><span>Spillet i hele Danmark</span></p>
-<picture class="foto kort"><source type="image/avif" srcset="assets/sal-600.avif"><img src="assets/sal-600.webp" width="600" height="352" alt="Udsigt fra scenen over en festsal med dækkede borde"></picture>
+</div>
+<div class="trio">
+<button type="button" id="guitar" aria-pressed="false" style="--f:var(--blaa)"><svg viewBox="330 10 350 985" aria-hidden="true"><g><path fill-rule="evenodd" d="M 512 24 C 511 26, 510 28, 510 28 C 509 28, 509 31, 509 35 C 509 44, 504 48, 500 43 C 499 41, 498 41, 492 41 C 481 41, 479 44, 480 59 C 480 63, 486 67, 491 67 C 494 68, 496 69, 496 74 C 497 80, 496 81, 482 80 L 470 80 467 83 C 459 91, 465 104, 476 104 C 484 103, 485 104, 484 113 C 484 120, 479 124, 475 122 C 474 121, 471 121, 468 121 C 459 121, 456 123, 456 134 C 456 145, 458 148, 469 148 C 477 147, 477 148, 474 155 L 471 160 460 160 C 450 160, 450 160, 447 163 C 443 167, 441 172, 443 175 C 444 176, 445 179, 445 180 C 445 183, 445 184, 449 184 C 457 184, 461 188, 460 198 C 460 206, 460 207, 462 208 C 464 209, 465 211, 465 212 C 465 214, 466 216, 471 221 C 474 224, 477 227, 477 228 C 477 229, 477 231, 478 232 C 480 234, 481 241, 481 257 C 481 260, 481 289, 481 321 C 481 352, 480 382, 480 388 C 477 412, 476 436, 476 501 C 476 551, 476 571, 475 574 C 474 575, 473 580, 473 584 C 472 591, 468 597, 464 597 C 463 597, 461 597, 460 599 C 457 602, 437 602, 434 599 C 432 597, 430 597, 429 597 C 427 597, 425 595, 423 594 C 422 593, 420 592, 419 592 C 417 592, 413 586, 412 584 C 412 582, 410 580, 409 580 C 408 579, 408 578, 408 577 C 408 576, 407 574, 406 573 C 404 571, 404 569, 404 566 C 404 564, 403 560, 402 558 C 400 554, 399 552, 400 543 C 400 535, 400 533, 398 532 C 397 531, 397 530, 396 528 C 396 526, 395 525, 394 524 C 393 523, 392 522, 391 522 C 389 519, 378 519, 376 522 C 375 523, 372 526, 369 528 C 367 531, 365 533, 365 534 C 365 534, 364 535, 363 536 C 362 537, 360 540, 360 542 C 360 544, 359 547, 358 548 C 355 551, 356 601, 359 606 C 360 610, 361 612, 360 614 C 360 617, 360 619, 362 621 C 363 622, 364 625, 364 627 C 364 629, 365 633, 366 634 C 367 636, 368 639, 368 640 C 368 641, 368 643, 370 645 C 371 647, 373 650, 373 652 C 373 654, 373 655, 374 656 C 376 657, 376 658, 376 661 C 376 663, 377 665, 378 667 C 380 669, 381 671, 381 674 C 381 676, 381 679, 383 680 C 384 683, 385 684, 384 688 C 384 691, 384 695, 385 697 C 386 703, 386 713, 385 718 C 384 721, 384 725, 384 728 C 385 733, 384 734, 383 737 C 381 738, 381 741, 381 743 C 381 745, 380 747, 378 749 C 377 750, 376 753, 376 755 C 375 757, 374 759, 373 760 C 372 761, 372 762, 372 764 C 372 766, 372 767, 370 768 C 369 769, 368 771, 368 772 C 368 773, 367 775, 366 776 C 364 777, 364 778, 364 779 C 364 780, 363 782, 362 783 C 361 783, 361 784, 361 785 C 361 786, 360 787, 359 788 C 357 789, 357 791, 357 792 C 357 793, 356 794, 355 796 C 353 797, 353 799, 353 800 C 353 801, 352 803, 351 804 C 350 805, 348 807, 348 809 C 348 811, 347 814, 346 815 C 344 817, 344 819, 344 820 C 345 822, 344 823, 343 825 C 341 826, 341 829, 340 833 C 340 836, 339 839, 338 841 C 335 844, 335 892, 338 898 C 339 901, 341 904, 341 906 C 341 907, 341 910, 343 911 C 344 913, 344 915, 344 916 C 344 918, 344 919, 346 920 C 347 921, 349 922, 349 924 C 349 925, 350 928, 352 930 C 353 932, 356 936, 358 938 C 362 944, 368 950, 372 952 C 374 953, 376 954, 376 954 C 376 955, 376 956, 377 956 C 378 956, 379 957, 380 958 C 381 959, 382 961, 383 961 C 384 961, 387 962, 390 964 C 392 966, 395 968, 396 968 C 397 968, 399 968, 401 969 C 402 971, 405 972, 407 972 C 409 972, 411 973, 412 974 C 414 976, 415 976, 416 976 C 418 976, 420 976, 422 977 C 425 978, 429 980, 433 980 C 437 980, 439 981, 441 982 C 442 984, 444 984, 450 984 C 455 984, 459 984, 464 986 C 474 989, 534 989, 543 986 C 548 984, 551 984, 557 984 C 563 984, 565 984, 566 982 C 568 980, 570 980, 575 980 C 579 980, 581 979, 582 978 C 584 977, 586 976, 589 976 C 591 976, 594 975, 595 974 C 597 972, 599 972, 600 972 C 601 972, 603 972, 604 971 C 605 969, 607 969, 608 969 C 608 969, 610 968, 612 967 C 613 965, 615 965, 616 965 C 618 965, 619 963, 620 962 C 621 961, 623 960, 623 960 C 624 960, 626 959, 627 958 C 627 957, 628 957, 629 957 C 630 957, 651 935, 653 932 C 654 930, 655 928, 655 927 C 656 925, 657 924, 658 924 C 659 924, 660 922, 660 921 C 660 919, 660 917, 661 916 C 662 915, 664 913, 664 910 C 664 908, 665 905, 666 904 C 668 903, 668 901, 668 896 C 668 892, 669 889, 670 886 C 672 881, 672 864, 670 859 C 669 857, 668 853, 668 848 C 668 841, 667 839, 666 837 C 664 835, 664 833, 664 831 C 664 829, 663 826, 662 825 C 660 823, 660 821, 660 820 C 660 818, 660 817, 659 816 C 658 815, 656 813, 656 811 C 656 809, 655 807, 654 807 C 653 807, 653 805, 653 804 C 653 803, 652 801, 651 800 C 649 799, 649 797, 649 796 C 649 794, 647 793, 646 792 C 644 791, 644 789, 644 787 C 644 786, 643 784, 642 784 C 641 784, 640 781, 638 778 C 636 775, 634 772, 634 771 C 633 771, 633 769, 633 768 C 633 767, 631 764, 630 762 C 628 760, 628 758, 628 756 C 628 755, 628 753, 626 751 C 623 746, 622 724, 626 719 C 628 717, 628 715, 628 711 C 628 706, 628 705, 630 703 C 631 702, 632 699, 632 696 C 632 693, 633 691, 634 689 C 635 688, 636 686, 636 683 C 636 680, 637 678, 638 677 C 639 676, 640 674, 640 672 C 640 669, 641 667, 642 665 C 643 664, 644 662, 644 659 C 644 656, 645 654, 646 652 C 648 651, 648 649, 648 641 C 648 636, 649 631, 649 630 C 651 627, 651 619, 649 613 C 648 609, 647 606, 648 602 C 648 598, 648 597, 647 596 C 645 596, 645 594, 645 593 C 645 591, 643 589, 642 587 C 641 586, 640 584, 640 583 C 640 580, 630 576, 622 576 L 614 576 608 581 C 605 585, 603 587, 604 588 C 604 589, 604 592, 602 594 C 601 598, 600 601, 600 608 C 600 614, 600 617, 598 618 C 597 619, 596 622, 596 624 C 596 627, 595 629, 594 630 C 593 631, 593 632, 593 633 C 593 634, 583 643, 580 645 C 575 649, 547 649, 543 646 C 542 645, 540 645, 539 644 C 538 644, 537 643, 536 642 C 536 641, 535 640, 534 639 C 534 638, 533 636, 532 635 C 532 633, 531 605, 532 536 C 532 440, 532 406, 528 329 C 527 289, 528 213, 530 211 C 531 210, 532 207, 532 205 C 532 203, 532 201, 534 200 C 535 200, 536 198, 536 197 C 536 195, 538 192, 544 186 C 550 180, 553 177, 552 176 C 552 175, 552 173, 553 172 C 554 170, 554 169, 553 166 C 552 164, 552 160, 552 156 C 552 150, 551 148, 550 145 C 548 142, 547 141, 548 136 C 549 131, 548 130, 546 125 C 544 120, 543 118, 544 114 C 544 111, 544 109, 542 107 C 534 97, 540 72, 552 68 C 555 67, 561 62, 561 61 C 561 61, 561 60, 562 59 C 566 56, 565 50, 560 45 C 557 43, 550 36, 545 31 L 534 21 524 21 L 514 21 512 24 M 471 683 C 466 688, 466 693, 471 697 L 474 700 504 700 L 533 701 537 697 C 540 694, 540 693, 540 689 C 539 680, 540 680, 505 680 L 474 680 471 683 M 478 741 C 476 742, 474 743, 472 744 C 466 746, 466 758, 472 760 C 473 760, 475 762, 476 763 C 479 765, 527 765, 532 764 C 544 758, 545 748, 534 742 C 528 739, 483 738, 478 741 M 477 799 C 468 802, 465 811, 471 817 L 474 820 502 820 L 530 821 533 818 C 534 817, 536 814, 537 813 L 540 809 537 805 C 535 801, 534 800, 532 800 C 526 799, 480 799, 477 799 M 567 811 C 560 818, 564 827, 574 828 C 582 829, 586 822, 584 813 L 583 809 579 808 C 576 808, 573 808, 572 808 C 571 808, 569 809, 567 811 M 616 837 C 608 840, 608 841, 608 848 C 608 857, 612 861, 620 860 C 623 860, 625 859, 627 857 C 627 856, 629 854, 630 853 C 634 849, 633 847, 627 841 C 621 835, 620 835, 616 837 M 482 859 C 469 860, 463 869, 471 877 L 474 880 504 880 L 534 880 537 877 C 540 874, 540 874, 540 868 L 539 861 534 860 C 528 858, 494 858, 482 859"/><path class="streng" d="M487 250V690M497 250V690M507 250V690M517 250V690"/></g></svg><span class="stor">Guitar</span><small>Tænd guitaren</small></button>
+<button type="button" id="bas" aria-pressed="false" style="--f:var(--roed)"><svg viewBox="325 10 350 985" aria-hidden="true"><g><path d="M474 640V150L462 120 474 28C500 6 540 14 552 44L540 150V640Z"/><path d="M444 44h26v16h-26zM440 70h30v16h-30zM437 96h30v16h-30zM437 122h32v16h-32z"/><path d="M472 575C430 575 412 540 398 490 386 448 340 456 340 516 340 580 376 616 362 684 346 744 326 800 348 884 376 984 636 990 660 884 680 800 640 748 634 696 628 646 672 620 668 566 664 520 616 520 598 550 586 568 566 576 542 575Z"/><path class="hul" d="M462 715h48v26h-48zM508 745h48v26h-48zM470 868h74v22h-74z"/><circle class="hul" cx="598" cy="800" r="11"/><circle class="hul" cx="604" cy="846" r="11"/><path class="streng" d="M485 150V868M498 150V868M513 150V868M527 150V868"/></g></svg><span class="stor">Bas</span><small>Tænd bassen</small></button>
+<button type="button" id="trommer" aria-pressed="false" style="--f:var(--cyan)"><svg viewBox="0 10 350 985" aria-hidden="true"><path class="stel" d="M62 345V975M30 985 62 925 94 985M292 265V975M260 985 292 925 324 985M175 640V560"/><g id="hh"><path d="M-8 338C40 318 90 318 132 338 90 352 40 352-8 338Z"/></g><g id="cr"><path d="M206 262C262 226 330 232 372 254 330 274 262 280 206 262Z"/></g><g id="sn"><path d="M36 470H168V566C130 584 74 584 36 566Z"/><path class="hul" d="M36 490H168v7H36zM36 548H168v7H36z"/></g><path d="M184 430H314V552C276 572 222 572 184 552Z"/><path class="hul" d="M184 450H314v7H184zM184 534H314v7H184z"/><g id="ki"><circle cx="175" cy="800" r="172"/><circle class="hul" cx="175" cy="800" r="150"/><circle cx="175" cy="800" r="141"/><text class="hul" x="175" y="792" text-anchor="middle" font-family="Saira" font-weight="800" font-size="76">THE HIT</text><text class="hul" x="175" y="860" text-anchor="middle" font-family="Saira" font-weight="800" font-size="76">HOUSE</text></g></svg><span class="stor">Trommer</span><small>Tænd trommerne</small></button>
+<p class="status" id="status" aria-live="polite">Tryk på et instrument, og sæt bandet i gang. Der kommer lyd.</p>
 </div>
 </section>
 
-<section class="sek panel"><div class="w">
-<div class="midt">
-<h2>Solid erfaring – fed energi</h2>
-<p>The Hit House har mere end 20 års erfaring med at levere rockmusik til festlige lejligheder i hele Danmark. Vi er en klassisk trio – guitar, bas og trommer – og vores mål er altid det samme: at skabe en aften, hvor dansegulvet er fyldt, og hvor gæsterne synger med på de største rockhits.</p>
-<p>Vi leverer alt fra Elvis til AC/DC, Kim Larsen til Tina Turner – musik, som alle kender og elsker.</p>
+<style>
+.scene{background:#060a24;color:#fff;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}
+.scene img{display:block;width:100%;height:100%;min-height:560px;object-fit:cover;object-position:58% 50%}
+.scene div{padding:72px max(20px,calc((100vw - 1240px)/2)) 72px 56px}
+.scene h2{font-size:clamp(52px,6.4vw,96px);margin-bottom:28px}
+.scene p+p{margin-top:16px}
+@media(max-width:900px){.scene{display:block}.scene img{min-height:0;aspect-ratio:4/3}.scene div{padding:40px 20px 64px}}
+</style>
+<section class="scene">
+<img src="assets/scene.webp" width="1000" height="666" loading="lazy" alt="Guitarist synger i mikrofon i blåt scenelys">
+<div>
+<h2>Over 300 shows i hele Danmark</h2>
+<p>The Hit House har mere end 20 års erfaring med at levere rockmusik til festlige lejligheder. Vores mål er altid det samme: at skabe en aften, hvor dansegulvet er fyldt, og hvor gæsterne synger med på de største rockhits.</p>
+<p>Vi medbringer professionelt lyd- og lysanlæg til over 200 gæster, så du får den fulde koncertoplevelse, uanset arrangementets størrelse.</p>
 </div>
-<a class="video" href="https://www.youtube.com/watch?v=e1_hcSf_rhg" data-yt="e1_hcSf_rhg" aria-label="Afspil video: The Hit House – Live musik"><picture><source type="image/avif" srcset="assets/video-672.avif"><img src="assets/video-672.webp" width="672" height="377" alt="" loading="lazy"></picture><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l18 10L4 22z"/></svg></span></a>
-<div class="tre">
-<article><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="12" r="5.7"/><circle cx="15.5" cy="12" r="5.7" fill="#fad748" stroke="#191a1f"/></svg><h3>Bryllupper</h3><p>Skab uforglemmelige minder på dansegulvet til dit bryllup. Med The Hit House får I et levende soundtrack til jeres store dag – fra de første toner, der sætter stemningen, til de sidste hits, der holder festen kørende til den lyse morgen. Vi sørger for, at både brudepar og gæster får en aften fyldt med musik, glæde og masser af dans.</p></article>
-<article><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path stroke-width="1.8" stroke-linecap="round" d="M8.5 8.5h0M12 8.5h0M15.5 8.5h0M8.5 12h0M12 12h0M15.5 12h0M8.5 15.5h0M12 15.5h0M15.5 15.5h0"/></svg><h3>Firmafester</h3><p>Vil du have en firmafest, hvor kollegerne glemmer alt om PowerPoints og deadlines? The Hit House leverer rockklassikere, der skaber energi, fællesskab og grin på tværs af afdelinger. Musikken sørger for, at folk slipper hæmningerne, og dansegulvet bliver det sted, hvor alle mødes. Vi gør det let for jer at få en fest, som medarbejderne taler om længe efter.</p></article>
-<article><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="2.8"/><circle cx="19" cy="5" r="2.8"/><circle cx="5" cy="19" r="2.8"/><circle cx="19" cy="19" r="2.8"/><path d="M7.8 5h8.4M5 7.8v8.4"/></svg><h3>Byfester &amp; events</h3><p>Vi elsker at spille for et stort publikum – og vi ved, hvordan man leverer energi, der rammer både unge og ældre. Til byfester, festivaler eller åbne events spiller vi de største rockhits, som alle kan synge med på. Med vores erfaring, professionelle setup og spilleglæde sørger vi for, at jeres publikum får en koncertoplevelse, der løfter hele arrangementet.</p></article>
-</div>
-<div class="midt">
-<p>Vi medbringer professionelt lyd- og lysanlæg til over 200 gæster, så du får den fulde koncertoplevelse – uanset arrangementets størrelse.</p>
-<p style="margin-top:48px"><a class="knap" href="mailto:info@thehithouse.dk">Book os til din næste fest</a></p>
-</div>
-</div></section>
+</section>
 
-<section class="sek"><div class="saet w">
-<div class="band kort">
-<picture><source type="image/avif" srcset="assets/band-720.avif"><img src="assets/band-720.webp" width="720" height="480" alt="The Hit House på scenen med guitar, bas og trommer" loading="lazy"></picture>
-<h2>Rockhits du kender – og ikke kan sidde stille til</h2>
-<p>Vores sætliste er spækket med klassikere fra både danske og internationale kunstnere.</p>
-</div>
-<div class="liste kort">
-<h2>Sætlisten tæller bl.a. kunstnere som</h2>
+<style>
+.saet{position:relative;background:var(--sort);padding-block:clamp(56px,8vw,112px);overflow:hidden}
+.saet>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.5}
+.saet .w{position:relative;display:flex;justify-content:flex-end}
+.ark{position:relative;width:min(600px,100%);background:#fffdf4;padding:64px clamp(24px,5vw,56px) 44px;transform:rotate(-1.6deg)}
+.ark::before,.ark::after{content:"";position:absolute;top:-16px;width:120px;height:38px;background:#2b2a2f}
+.ark::before{left:-34px;transform:rotate(-24deg)}.ark::after{right:-34px;transform:rotate(21deg)}
+.ark h2{font:400 clamp(30px,4vw,42px)/1.1 Tusch,cursive;letter-spacing:0;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px;margin-bottom:28px}
+.ark ul{list-style:none;padding:0;font:400 clamp(27px,4.6vw,46px)/1.28 Tusch,cursive}
+.ark li{padding-left:.7em;text-indent:-.7em}
+.ark p{margin-top:24px}
+</style>
+<section class="saet" id="saetliste">
+<img src="assets/band.webp" width="720" height="480" loading="lazy" alt="The Hit House på scenen med guitar, bas og trommer">
+<div class="w"><div class="ark">
+<h2>Sætliste, bl.a.</h2>
 <ul><li>Kim Larsen</li><li>Tina Turner</li><li>Bryan Adams</li><li>AC/DC</li><li>Creedence Clearwater Revival</li><li>Gasoline</li><li>The Beatles</li></ul>
-<p>… Vi lover, at der er noget for enhver smag – og at dansegulvet bliver fyldt.</p>
-</div>
-</div></section>
+<p>Vi lover, at der er noget for enhver smag, og at dansegulvet bliver fyldt.</p>
+</div></div>
+</section>
 
-<section class="sek panel" id="booking"><div class="w">
-<div class="midt kontakt">
-<h2>Book The Hit House til din næste fest</h2>
-<p>Skal din fest have musik, der virkelig løfter stemningen?</p>
-<p>Kontakt os for yderligere information:</p>
-<p style="margin-top:28px">📞 <a href="tel:+4520633946">+45 20 63 39 46</a><br>📧 <a href="mailto:info@thehithouse.dk">info@thehithouse.dk</a></p>
+<style>
+.fester{padding-block:clamp(64px,9vw,128px)}
+.fest{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:12px 48px;align-items:start;padding-block:36px;border-top:4px solid var(--sort)}
+.fest:last-child{padding-bottom:0}
+.fest h2{font-size:clamp(60px,9vw,128px);line-height:.8}
+.fest p{max-width:36em}
+@media(max-width:900px){.fest{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section class="fester w" id="fester">
+<div class="fest"><h2>Bryllup</h2><p>I får et levende soundtrack til jeres store dag, fra de første toner, der sætter stemningen, til de sidste hits, der holder festen kørende til den lyse morgen. Vi sørger for, at både brudepar og gæster får en aften fyldt med musik, glæde og masser af dans.</p></div>
+<div class="fest"><h2>Firmafest</h2><p>Vil du have en firmafest, hvor kollegerne glemmer alt om PowerPoints og deadlines? Rockklassikerne skaber energi, fællesskab og grin på tværs af afdelinger, og dansegulvet bliver det sted, hvor alle mødes.</p></div>
+<div class="fest"><h2>Byfest</h2><p>Vi elsker at spille for et stort publikum, og vi ved, hvordan man rammer både unge og ældre. Til byfester, festivaler og åbne events spiller vi de rockhits, som alle kan synge med på.</p></div>
+</section>
+
+<style>
+.book{background:var(--blaa);color:#fff;padding-block:clamp(64px,8vw,112px)}
+.book .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px}
+.pris{font-size:clamp(110px,15vw,216px);display:block;line-height:.8;color:var(--gul);margin:32px 0 20px;font-variant-numeric:tabular-nums}
+.book ul{padding-left:1.1em;margin-top:16px}
+.book fieldset{border:0;padding:0;margin-bottom:26px}
+.book legend,.book label.l{display:block;font-weight:600;margin-bottom:10px;padding:0}
+.valg{display:flex;flex-wrap:wrap;gap:8px}
+.valg label{position:relative;cursor:pointer}
+.valg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.valg span{display:flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid #fff}
+.valg input:checked+span{background:var(--gul);border-color:var(--gul);color:var(--sort);font-weight:600}
+.valg input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.book input[type=date]{font:inherit;color:#fff;background:transparent;border:2px solid #fff;border-radius:0;min-height:52px;padding:8px 16px;width:min(280px,100%);color-scheme:dark;margin-bottom:30px}
+.book .knap{background:var(--gul);color:var(--sort)}.book .knap:hover{background:#fff;color:var(--sort)}
+.direkte{margin-top:24px}.direkte a{font-weight:600;white-space:nowrap}
+footer{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:16px}
+@media(max-width:900px){.book .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="book" id="booking"><div class="w">
+<div>
+<h2>Hvor skal vi spille?</h2>
+<output class="stor pris" id="pris" for="vest oest">12.000</output>
+<p>kroner er et priseksempel på et rockshow på 3 x 45 minutter. Det er inklusive:</p>
+<ul><li>professionelt lyd- og lysanlæg, tilpasset op til 200+ gæster</li><li>opsætning, så du kan læne dig tilbage</li><li id="transport">transport på Fyn og i Jylland</li></ul>
+<p style="margin-top:16px">Vi tilpasser spilletiden til dit arrangement.</p>
 </div>
-<div class="pris kort">
-<ul>
-<li><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 9.5A9.2 9.2 0 1 1 16.5 4M7.5 11.5l4 4L22 4.5"/></svg><div><h3>Alsidig sætliste</h3><p>Et energisk mix af rockklassikere fra 60’erne, 70’erne og 80’erne – musik der holder gang i dansegulvet hele aftenen.</p></div></li>
-<li><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 9.5A9.2 9.2 0 1 1 16.5 4M7.5 11.5l4 4L22 4.5"/></svg><div><h3>Professionel afvikling</h3><p>Vi sørger for lyd, lys og opsætning, så du kan læne dig tilbage og nyde festen.</p></div></li>
-<li><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 9.5A9.2 9.2 0 1 1 16.5 4M7.5 11.5l4 4L22 4.5"/></svg><div><h3>Fleksibel spilletid</h3><p>Vi tilpasser længden på showet til dit arrangement – uanset om det er bryllup, firmafest, byfest eller privat fest.</p></div></li>
-</ul>
-<div class="boks kort">
-<h2>Pris eksempel<br>12.000 kr</h2>
-<h3>Du får 3 x 45 minutter rock show</h3>
-<p>💡 Inklusiv professionelt lyd- og lysanlæg, tilpasset op til +200 gæster</p>
-<p>💡 Erfaren rocktrio med +20 års erfaring – vi ved, hvordan man fylder dansegulvet</p>
-<p>💡 Transport inkluderet (Fyn &amp; Jylland) – kun +1.000 kr. ekstra til Sjælland</p>
-<a class="knap" href="mailto:info@thehithouse.dk">Book os til din fest</a>
-</div>
-</div>
+<form id="form">
+<fieldset><legend>Landsdel</legend><div class="valg"><label><input type="radio" name="sted" id="vest" value="Fyn eller Jylland" checked><span>Fyn eller Jylland</span></label><label><input type="radio" name="sted" id="oest" value="Sjælland"><span>Sjælland</span></label></div></fieldset>
+<fieldset><legend>Anledning</legend><div class="valg"><label><input type="radio" name="fest" id="f1" value="bryllup" checked><span>Bryllup</span></label><label><input type="radio" name="fest" id="f2" value="firmafest"><span>Firmafest</span></label><label><input type="radio" name="fest" id="f3" value="byfest"><span>Byfest</span></label><label><input type="radio" name="fest" id="f4" value="privat fest"><span>Privat fest</span></label></div></fieldset>
+<label class="l" for="dato">Dato, hvis du kender den</label><input type="date" id="dato">
+<div><a class="knap" id="send" href="mailto:info@thehithouse.dk">Skriv mailen til os</a></div>
+<p class="direkte">Knappen åbner en færdig mail i dit mailprogram. Du kan også ringe på <a href="tel:+4520633946">+45 20 63 39 46</a> eller skrive til <a href="mailto:info@thehithouse.dk">info@thehithouse.dk</a>.</p>
+</form>
 </div></section>
 </main>
+<footer class="w"><span>The Hit House, rocktrio</span><a href="https://www.facebook.com/thehithouse">Følg os på Facebook</a><span>Bandfoto: Jesper Lund, jelufoto.dk</span></footer>
 
-<footer class="w">
-<a class="fb" href="https://www.facebook.com/thehithouse" aria-label="The Hit House på Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.6-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
-<p><a href="./">Live musik til fest – The Hit House</a></p>
-</footer>
 <script>
-// YouTube hentes først, når nogen trykker afspil.
-document.querySelector('.video').addEventListener('click',function(e){
-  if(e.metaKey||e.ctrlKey||e.shiftKey)return;
-  e.preventDefault();
-  var d=document.createElement('div'),f=document.createElement('iframe');
-  d.className='video';
-  f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.yt+'?autoplay=1&rel=0';
-  f.title='The Hit House – Live musik';
-  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
-  f.referrerPolicy='strict-origin-when-cross-origin';
-  d.appendChild(f);this.replaceWith(d);f.focus();
+{
+const $=i=>document.getElementById(i), navne=['guitar','bas','trommer'], paa={guitar:false,bas:false,trommer:false};
+const rolig=matchMedia('(prefers-reduced-motion:reduce)');
+
+/* Booking: pris og færdig mail */
+const opdater=()=>{
+  const oest=$('oest').checked, fest=document.querySelector('[name=fest]:checked').value, d=$('dato').value;
+  $('pris').textContent=oest?'13.000':'12.000';
+  $('transport').textContent=oest?'transport til Sjælland (1.000 kr. ekstra)':'transport på Fyn og i Jylland';
+  const dato=d?d.split('-').reverse().map(Number).join('.'):'';
+  const tekst=`Hej The Hit House\n\nVi vil gerne høre, om I kan spille til vores ${fest}.\n\nLandsdel: ${oest?'Sjælland':'Fyn eller Jylland'}\nDato: ${dato||'ikke fastlagt endnu'}\nAntal gæster: \n\nVenlig hilsen\n`;
+  $('send').href='mailto:info@thehithouse.dk?subject='+encodeURIComponent('Booking: '+fest+(dato?' '+dato:''))+'&body='+encodeURIComponent(tekst);
+};
+$('form').addEventListener('input',opdater);$('form').addEventListener('submit',e=>e.preventDefault());
+
+/* Bandet: al lyd laves i browseren. Egen blues-rundgang, ingen indspilninger. */
+let ctx,ud,stoej,kanal={},trin=0,naeste=0,ur=0;
+const OTTENDEDEL=60/138/2, RUNDE=[0,0,0,0,5,5,0,0,7,5,0,7], hz=n=>110*2**(n/12);
+function start(){
+  ctx=new (window.AudioContext||window.webkitAudioContext)();
+  ud=ctx.createDynamicsCompressor();ud.threshold.value=-16;ud.ratio.value=5;
+  const m=ctx.createGain();m.gain.value=.75;ud.connect(m).connect(ctx.destination);
+  for(const n of navne){kanal[n]=ctx.createGain();kanal[n].gain.value=0}
+  const drive=ctx.createWaveShaper(),k=new Float32Array(1025);for(let i=0;i<1025;i++){const x=i/512-1;k[i]=Math.tanh(x*7)}
+  drive.curve=k;drive.oversample='2x';
+  const kab=ctx.createBiquadFilter();kab.type='lowpass';kab.frequency.value=3100;
+  const bund=ctx.createBiquadFilter();bund.type='highpass';bund.frequency.value=110;
+  const g=ctx.createGain();g.gain.value=.2;kanal.ind=ctx.createGain();kanal.ind.gain.value=.5;
+  kanal.ind.connect(drive).connect(kab).connect(bund).connect(g).connect(kanal.guitar).connect(ud);
+  kanal.bas.connect(ud);kanal.trommer.connect(ud);
+  stoej=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);const s=stoej.getChannelData(0);for(let i=0;i<s.length;i++)s[i]=Math.random()*2-1;
+}
+function tone(f,t,l,type,styrke,til,cut){
+  const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(styrke,t+.006);g.gain.exponentialRampToValueAtTime(styrke*.35,t+l*.7);g.gain.linearRampToValueAtTime(0,t+l);
+  if(cut){const q=ctx.createBiquadFilter();q.type='lowpass';q.frequency.setValueAtTime(cut,t);q.frequency.exponentialRampToValueAtTime(cut*.35,t+l);o.connect(q).connect(g)}else o.connect(g);
+  g.connect(til);o.start(t);o.stop(t+l+.02);
+}
+function sus(t,l,styrke,type,f){
+  const b=ctx.createBufferSource(),q=ctx.createBiquadFilter(),g=ctx.createGain();b.buffer=stoej;b.loop=true;q.type=type;q.frequency.value=f;
+  g.gain.setValueAtTime(styrke,t);g.gain.exponentialRampToValueAtTime(.001,t+l);b.connect(q).connect(g).connect(kanal.trommer);b.start(t,Math.random()*.5);b.stop(t+l);
+}
+function slag(sel,t,kf,ms){
+  if(rolig.matches)return;
+  setTimeout(()=>{const e=document.querySelector(sel);e&&e.animate(kf,{duration:ms,easing:'ease-out'})},Math.max(0,(t-ctx.currentTime)*1000));
+}
+function spil(i,t){
+  const takt=Math.floor(i/8)%12, s=i%8, r=RUNDE[takt], L=OTTENDEDEL;
+  if(paa.guitar){
+    const sekst=s%4>1, sidst=takt===11&&s>3;
+    if(sidst){[12,10,7,5].forEach((n,j)=>j===s-4&&tone(hz(n+12),t,L*.95,'sawtooth',.5,kanal.ind))}
+    else{tone(hz(r),t,L*.86,'sawtooth',.4,kanal.ind);tone(hz(r+(sekst?9:7)),t,L*.86,'sawtooth',.36,kanal.ind)}
+    slag('#guitar g',t,[{transform:`rotate(${s%2?1.4:-1.4}deg) scale(1.015)`},{transform:'none'}],150);
+  }
+  if(paa.bas){
+    tone(hz(r-12+[0,0,4,4,7,7,9,7][s]),t,L*.92,'sawtooth',.42,kanal.bas,900);
+    tone(hz(r-12+[0,0,4,4,7,7,9,7][s]),t,L*.92,'sine',.4,kanal.bas);
+    if(s%2===0)slag('#bas g',t,[{transform:'translateY(1.4%)'},{transform:'none'}],240);
+  }
+  if(paa.trommer){
+    const fill=takt===11&&s>5;
+    if(s===0||s===4||s===5){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(46,t+.11);g.gain.setValueAtTime(.95,t);g.gain.exponentialRampToValueAtTime(.001,t+.26);o.connect(g).connect(kanal.trommer);o.start(t);o.stop(t+.28);slag('#ki',t,[{transform:'scale(1.05)'},{transform:'none'}],180)}
+    if(s===2||s===6||fill){sus(t,.17,.5,'highpass',1400);tone(190,t,.1,'triangle',.4,kanal.trommer);slag('#sn',t,[{transform:'translateY(9px)'},{transform:'none'}],160)}
+    sus(t,s%2?.035:.06,s%2?.12:.2,'highpass',7500);slag('#hh',t,[{transform:'rotate(-5deg)'},{transform:'none'}],130);
+    if(takt===0&&s===0){sus(t,1.1,.34,'highpass',4200);slag('#cr',t,[{transform:'rotate(12deg)'},{transform:'rotate(-7deg)'},{transform:'none'}],700)}
+  }
+}
+function planlaeg(){while(naeste<ctx.currentTime+.14){spil(trin++,naeste);naeste+=OTTENDEDEL}}
+function vis(){
+  const n=navne.filter(x=>paa[x]);
+  for(const x of navne){const b=$(x);b.setAttribute('aria-pressed',paa[x]);b.querySelector('small').textContent=(paa[x]?'Sluk ':'Tænd ')+{guitar:'guitaren',bas:'bassen',trommer:'trommerne'}[x]}
+  $('status').innerHTML=n.length===3?'Så er trioen samlet. Det lyder meget bedre live. <a href="#booking">Book os til din fest</a>':n.length?'Godt begyndt. '+(n.length===2?'Der mangler kun én.':'Tænd de to andre også.'):'Tryk på et instrument, og sæt bandet i gang. Der kommer lyd.';
+}
+function sluk(){clearInterval(ur);ur=0;for(const x of navne)paa[x]=false;if(ctx)for(const x of navne)kanal[x].gain.setTargetAtTime(0,ctx.currentTime,.02);vis()}
+for(const x of navne)$(x).addEventListener('click',()=>{
+  if(!ctx)start();
+  ctx.resume();paa[x]=!paa[x];
+  kanal[x].gain.setTargetAtTime(paa[x]?1:0,ctx.currentTime,.015);
+  if(!ur&&paa[x]){trin=0;naeste=ctx.currentTime+.06;ur=setInterval(planlaeg,30)}
+  if(!navne.some(n=>paa[n])){clearInterval(ur);ur=0}
+  vis();
 });
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&ur)sluk()});
+opdater();
+}
 </script>
 </body>
 </html>
