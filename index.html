@@ -111,7 +111,7 @@ a{color:inherit}
 
 <style>
 .saet{position:relative;background:var(--sort);padding-block:clamp(56px,8vw,112px);overflow:hidden}
-.saet>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.5}
+.saet>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 40%;opacity:.88}
 .saet .w{position:relative;display:flex;justify-content:flex-end}
 .ark{position:relative;width:min(600px,100%);background:#fffdf4;padding:64px clamp(24px,5vw,56px) 44px;transform:rotate(-1.6deg)}
 .ark::before,.ark::after{content:"";position:absolute;top:-16px;width:120px;height:38px;background:#2b2a2f}
@@ -122,7 +122,7 @@ a{color:inherit}
 .ark p{margin-top:24px}
 </style>
 <section class="saet" id="saetliste">
-<img src="assets/band.webp" width="720" height="480" loading="lazy" alt="The Hit House på scenen med guitar, bas og trommer">
+<img src="assets/trommer-oppefra.webp" width="1200" height="800" loading="lazy" alt="Trommeslageren set oppefra midt i et nummer">
 <div class="w"><div class="ark">
 <h2>Sætliste, bl.a.</h2>
 <ul><li>Kim Larsen</li><li>Tina Turner</li><li>Bryan Adams</li><li>AC/DC</li><li>Creedence Clearwater Revival</li><li>Gasoline</li><li>The Beatles</li></ul>
@@ -142,6 +142,17 @@ a{color:inherit}
 <div class="fest"><h2>Bryllup</h2><p>I får et levende soundtrack til jeres store dag, fra de første toner, der sætter stemningen, til de sidste hits, der holder festen kørende til den lyse morgen. Vi sørger for, at både brudepar og gæster får en aften fyldt med musik, glæde og masser af dans.</p></div>
 <div class="fest"><h2>Firmafest</h2><p>Vil du have en firmafest, hvor kollegerne glemmer alt om PowerPoints og deadlines? Rockklassikerne skaber energi, fællesskab og grin på tværs af afdelinger, og dansegulvet bliver det sted, hvor alle mødes.</p></div>
 <div class="fest"><h2>Byfest</h2><p>Vi elsker at spille for et stort publikum, og vi ved, hvordan man rammer både unge og ældre. Til byfester, festivaler og åbne events spiller vi de rockhits, som alle kan synge med på.</p></div>
+</section>
+
+<style>
+.fotos{display:grid;grid-template-columns:minmax(0,150fr) minmax(0,150fr) minmax(0,75fr);background:var(--sort)}
+.fotos img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.fotos{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.fotos img:first-child{grid-column:1/-1}.fotos img:not(:first-child){height:46vw}}
+</style>
+<section class="fotos" aria-label="Billeder af bandet">
+<img src="assets/band.webp" width="720" height="480" loading="lazy" alt="The Hit House på scenen med guitar, bas og trommer">
+<img src="assets/trommeslager.webp" width="720" height="480" loading="lazy" alt="Trommeslageren spiller i blåt scenelys">
+<img src="assets/nissehue.webp" width="600" height="801" loading="lazy" alt="Trommesæt med lys i stortrommen og en nissehue på mikrofonstativet">
 </section>
 
 <style>
@@ -180,7 +191,7 @@ footer{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-conte
 </form>
 </div></section>
 </main>
-<footer class="w"><span>The Hit House, rocktrio</span><a href="https://www.facebook.com/thehithouse">Følg os på Facebook</a><span>Bandfoto: Jesper Lund, jelufoto.dk</span></footer>
+<footer class="w"><span>The Hit House, rocktrio</span><a href="https://www.facebook.com/thehithouse">Følg os på Facebook</a><span>Foto: Jesper Lund, jelufoto.dk</span></footer>
 
 <script>
 {
