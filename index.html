@@ -168,7 +168,20 @@ a{color:inherit}
 .valg span{display:flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid #fff}
 .valg input:checked+span{background:var(--gul);border-color:var(--gul);color:var(--sort);font-weight:600}
 .valg input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
-.book input[type=date]{font:inherit;color:#fff;background:transparent;border:2px solid #fff;border-radius:0;min-height:52px;padding:8px 16px;width:min(280px,100%);color-scheme:dark;margin-bottom:30px}
+.felter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.felt{margin-bottom:26px}.bred{grid-column:1/-1}
+.felt input,.felt textarea{display:block;width:100%;font:inherit;color:#fff;background:transparent;border:2px solid #fff;border-radius:0;min-height:52px;padding:8px 16px;color-scheme:dark}
+.felt textarea{min-height:120px;resize:vertical}
+.felt input[type=number]{appearance:textfield;-moz-appearance:textfield}.felt input::-webkit-inner-spin-button{display:none}
+@supports(-webkit-touch-callout:none){.felt input[type=date],.felt input[type=time]{-webkit-appearance:none;appearance:none}}
+.fejl{background:#fff;color:#a3170c;font-weight:600;font-size:16px;line-height:1.35;padding:8px 12px;margin-top:8px}
+.felt [aria-invalid=true],[aria-invalid=true] .valg span{border-style:dashed}
+.knapper{display:flex;flex-wrap:wrap;gap:12px}
+.book .knap.anden{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}.book .knap.anden:hover{background:#fff;color:var(--sort)}
+.besked{margin-top:16px;font-weight:600}.besked:empty{display:none}
+#kopi{margin-top:16px}
+[hidden]{display:none!important}
+@media(max-width:480px){.felter{grid-template-columns:minmax(0,1fr)}.knapper .knap{width:100%;justify-content:center}}
 .book .knap{background:var(--gul);color:var(--sort)}.book .knap:hover{background:#fff;color:var(--sort)}
 .direkte{margin-top:24px}.direkte a{font-weight:600;white-space:nowrap}
 footer{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:16px}
@@ -182,12 +195,23 @@ footer{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-conte
 <ul><li>professionelt lyd- og lysanlæg, tilpasset op til 200+ gæster</li><li>opsætning, så du kan læne dig tilbage</li><li id="transport">transport på Fyn og i Jylland</li></ul>
 <p style="margin-top:16px">Vi tilpasser spilletiden til dit arrangement.</p>
 </div>
-<form id="form">
-<fieldset><legend>Landsdel</legend><div class="valg"><label><input type="radio" name="sted" id="vest" value="Fyn eller Jylland" checked><span>Fyn eller Jylland</span></label><label><input type="radio" name="sted" id="oest" value="Sjælland"><span>Sjælland</span></label></div></fieldset>
-<fieldset><legend>Anledning</legend><div class="valg"><label><input type="radio" name="fest" id="f1" value="bryllup" checked><span>Bryllup</span></label><label><input type="radio" name="fest" id="f2" value="firmafest"><span>Firmafest</span></label><label><input type="radio" name="fest" id="f3" value="byfest"><span>Byfest</span></label><label><input type="radio" name="fest" id="f4" value="privat fest"><span>Privat fest</span></label></div></fieldset>
-<label class="l" for="dato">Dato, hvis du kender den</label><input type="date" id="dato">
-<div><a class="knap" id="send" href="mailto:info@thehithouse.dk">Skriv mailen til os</a></div>
-<p class="direkte">Knappen åbner en færdig mail i dit mailprogram. Du kan også ringe på <a href="tel:+4520633946">+45 20 63 39 46</a> eller skrive til <a href="mailto:info@thehithouse.dk">info@thehithouse.dk</a>.</p>
+<form id="form" action="mailto:info@thehithouse.dk" method="post" enctype="text/plain">
+<fieldset role="radiogroup" id="sted" aria-required="true" aria-describedby="fejl-sted"><legend>Vælg landsdel</legend><div class="valg"><label><input type="radio" name="sted" id="vest" value="Fyn eller Jylland" required aria-describedby="fejl-sted"><span>Fyn eller Jylland</span></label><label><input type="radio" name="sted" id="oest" value="Sjælland" required aria-describedby="fejl-sted"><span>Sjælland</span></label></div><p class="fejl" id="fejl-sted" hidden></p></fieldset>
+<fieldset role="radiogroup" id="fest" aria-required="true" aria-describedby="fejl-fest"><legend>Vælg anledning</legend><div class="valg"><label><input type="radio" name="fest" value="Bryllup" required aria-describedby="fejl-fest"><span>Bryllup</span></label><label><input type="radio" name="fest" value="Firmafest" required aria-describedby="fejl-fest"><span>Firmafest</span></label><label><input type="radio" name="fest" value="Byfest" required aria-describedby="fejl-fest"><span>Byfest</span></label><label><input type="radio" name="fest" value="Privat fest" required aria-describedby="fejl-fest"><span>Privat fest</span></label></div><p class="fejl" id="fejl-fest" hidden></p></fieldset>
+<div class="felter">
+<div class="felt"><label class="l" for="dato">Dato for arrangementet</label><input id="dato" name="dato" type="date" required aria-describedby="fejl-dato"><p class="fejl" id="fejl-dato" hidden></p></div>
+<div class="felt"><label class="l" for="tid">Musikken starter kl.</label><input id="tid" name="tid" type="time" required aria-describedby="fejl-tid"><p class="fejl" id="fejl-tid" hidden></p></div>
+<div class="felt bred"><label class="l" for="spillested">By og spillested</label><input id="spillested" name="spillested" type="text" maxlength="150" required aria-describedby="fejl-spillested"><p class="fejl" id="fejl-spillested" hidden></p></div>
+<div class="felt"><label class="l" for="gaester">Antal gæster</label><input id="gaester" name="gaester" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="fejl-gaester"><p class="fejl" id="fejl-gaester" hidden></p></div>
+<div class="felt"><label class="l" for="navn">Navn</label><input id="navn" name="navn" type="text" autocomplete="name" maxlength="100" required aria-describedby="fejl-navn"><p class="fejl" id="fejl-navn" hidden></p></div>
+<div class="felt"><label class="l" for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="30" required aria-describedby="fejl-telefon"><p class="fejl" id="fejl-telefon" hidden></p></div>
+<div class="felt"><label class="l" for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="150" required aria-describedby="fejl-email"><p class="fejl" id="fejl-email" hidden></p></div>
+<div class="felt bred"><label class="l" for="ekstra">Ekstra besked eller ønsker (valgfrit)</label><textarea id="ekstra" name="ekstra" rows="4" maxlength="1000"></textarea></div>
+</div>
+<div class="knapper"><button type="submit" class="knap" id="send">Skriv mailen til os</button><button type="button" class="knap anden" id="kopier">Kopiér mailteksten</button></div>
+<p class="besked" id="besked" role="status"></p>
+<div class="felt" id="kopi" hidden><label class="l" for="kopitekst">Mailteksten</label><textarea id="kopitekst" rows="12" readonly></textarea></div>
+<p class="direkte">Den første knap åbner en færdig mail i dit mailprogram. Virker det ikke, så kopiér mailteksten, og sæt den ind i en mail til <a href="mailto:info@thehithouse.dk">info@thehithouse.dk</a>. Du kan også ringe på <a href="tel:+4520633946">+45 20 63 39 46</a>.</p>
 </form>
 </div></section>
 </main>
@@ -198,16 +222,71 @@ footer{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-conte
 const $=i=>document.getElementById(i), navne=['guitar','bas','trommer'], paa={guitar:false,bas:false,trommer:false};
 const rolig=matchMedia('(prefers-reduced-motion:reduce)');
 
-/* Booking: pris og færdig mail */
+/* Booking: pris, kontrol af felter og færdig mail */
+const MAIL='info@thehithouse.dk', form=$('form'), valgt=n=>(form.querySelector(`[name=${n}]:checked`)||{}).value||'', v=i=>$(i).value.trim();
 const opdater=()=>{
-  const oest=$('oest').checked, fest=document.querySelector('[name=fest]:checked').value, d=$('dato').value;
+  const oest=$('oest').checked;
   $('pris').textContent=oest?'13.000':'12.000';
   $('transport').textContent=oest?'transport til Sjælland (1.000 kr. ekstra)':'transport på Fyn og i Jylland';
-  const dato=d?d.split('-').reverse().map(Number).join('.'):'';
-  const tekst=`Hej The Hit House\n\nVi vil gerne høre, om I kan spille til vores ${fest}.\n\nLandsdel: ${oest?'Sjælland':'Fyn eller Jylland'}\nDato: ${dato||'ikke fastlagt endnu'}\nAntal gæster: \n\nVenlig hilsen\n`;
-  $('send').href='mailto:info@thehithouse.dk?subject='+encodeURIComponent('Booking: '+fest+(dato?' '+dato:''))+'&body='+encodeURIComponent(tekst);
 };
-$('form').addEventListener('input',opdater);$('form').addEventListener('submit',e=>e.preventDefault());
+const idag=()=>{const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-')};
+const DAGE=['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'], MDR=['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december'];
+const danskDato=s=>{const [aa,m,d]=s.split('-').map(Number);return {kort:`${d}. ${MDR[m-1]} ${aa}`,dag:DAGE[new Date(aa,m-1,d).getDay()]}};
+/* Hver regel giver en fejltekst eller en tom streng. Rækkefølgen følger siden. */
+const REGLER={
+  sted:()=>valgt('sted')?'':'Vælg, om vi skal spille på Fyn, i Jylland eller på Sjælland.',
+  fest:()=>valgt('fest')?'':'Vælg en anledning.',
+  dato:()=>{const d=v('dato');return !/^\d{4}-\d\d-\d\d$/.test(d)?'Skriv datoen for arrangementet.':d<idag()?'Datoen er passeret. Vælg en ny dato.':''},
+  tid:()=>/^\d\d:\d\d/.test(v('tid'))?'':'Skriv, hvornår musikken skal starte, fx 20.00.',
+  spillested:()=>v('spillested')?'':'Skriv by og spillested, fx Odense, forsamlingshuset.',
+  gaester:()=>/^\d+$/.test(v('gaester'))&&Number(v('gaester'))>0?'':'Skriv antal gæster som et helt tal, fx 80.',
+  navn:()=>v('navn')?'':'Skriv dit navn.',
+  telefon:()=>/^\+?[\d\s().\/-]+$/.test(v('telefon'))&&v('telefon').replace(/\D/g,'').length>7?'':'Skriv dit telefonnummer med mindst 8 cifre.',
+  email:()=>/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(v('email'))&&$('email').validity.valid?'':'Skriv en gyldig e-mailadresse, fx navn@eksempel.dk.',
+};
+const tjek=i=>{const f=REGLER[i](),e=$('fejl-'+i);e.textContent=f;e.hidden=!f;f?$(i).setAttribute('aria-invalid','true'):$(i).removeAttribute('aria-invalid');return !f};
+const alleOk=()=>{
+  const daarlige=Object.keys(REGLER).filter(i=>!tjek(i));
+  if(!daarlige.length)return true;
+  $('kopi').hidden=true;$('besked').textContent=daarlige.length===1?'Ét felt mangler eller skal rettes.':daarlige.length+' felter mangler eller skal rettes.';
+  const e=$(daarlige[0]);(e.tagName==='FIELDSET'?e.querySelector('input'):e).focus();
+  return false;
+};
+const mail=()=>{
+  const d=danskDato(v('dato'));
+  return {emne:`Booking: ${valgt('fest')} den ${d.kort}`,tekst:`Hej The Hit House
+
+Jeg vil gerne høre, om I er ledige til vores arrangement.
+
+Navn: ${v('navn')}
+Telefon: ${v('telefon')}
+E-mail: ${v('email')}
+Dato: ${d.dag} den ${d.kort}
+Ønsket starttidspunkt: kl. ${v('tid').slice(0,5).replace(':','.')}
+Anledning: ${valgt('fest')}
+By/spillested: ${v('spillested')}
+Antal gæster: ${Number(v('gaester'))}
+Landsdel: ${valgt('sted')}
+
+Ekstra besked:
+${v('ekstra')||'Ingen ekstra besked'}
+
+På forhånd tak.`};
+};
+form.noValidate=true;$('dato').min=idag();
+form.addEventListener('input',e=>{opdater();$('besked').textContent='';$('kopi').hidden=true;const i=e.target.name;if(REGLER[i]&&!$('fejl-'+i).hidden)tjek(i)});
+form.addEventListener('submit',e=>{
+  e.preventDefault();if(!alleOk())return;
+  const m=mail();$('kopi').hidden=true;
+  $('besked').textContent='Husk at trykke Send i dit mailprogram. Vi får først din forespørgsel, når du har sendt mailen.';
+  location.href=`mailto:${MAIL}?subject=${encodeURIComponent(m.emne)}&body=${encodeURIComponent(m.tekst.replace(/\r?\n/g,'\r\n'))}`;
+});
+$('kopier').addEventListener('click',async()=>{
+  if(!alleOk())return;
+  const {tekst}=mail();
+  try{await navigator.clipboard.writeText(tekst);$('kopi').hidden=true;$('besked').textContent=`Mailteksten er kopieret. Sæt den ind i en mail til ${MAIL}, og tryk Send.`}
+  catch(e){$('kopi').hidden=false;$('kopitekst').value=tekst;$('kopitekst').focus();$('kopitekst').select();$('besked').textContent=`Teksten kunne ikke kopieres automatisk. Den er markeret herunder. Kopiér den, og sæt den ind i en mail til ${MAIL}.`}
+});
 
 /* Bandet: al lyd laves i browseren. Egen blues-rundgang, ingen indspilninger. */
 let ctx,ud,stoej,kanal={},trin=0,naeste=0,ur=0;
